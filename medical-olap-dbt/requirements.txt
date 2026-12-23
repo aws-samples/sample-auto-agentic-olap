@@ -3,6 +3,6 @@
 dbt-core==1.12.4
 dbt-redshift==1.11.1
 # sqlparse 0.6.0 fixes PYSEC-2026-3696..3699 / PYSEC-2026-3923.
-sqlparse==0.6.0
+sqlparse==0.6.1
 # MetricFlow is pinned to the same commit the backend locks in uv.lock.
 metricflow @ git+https://github.com/dbt-labs/metricflow.git@afab9635481dd3e32a9f1895f37ca83bde08a920
